@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "1.45.2"
+  version: "1.46.1"
 
 package:
   name: opentelemetry-sdk
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/o/opentelemetry-sdk/opentelemetry_sdk-${{ version }}.tar.gz
-  sha256: 7eec4de13dd21ff3a1670dcb0e02079e692736f94d733dfdce5af461d884248d
+  sha256: 11de3f580ca275c8b7e57429c74edb5cea129f5d23222055380be67a683940ce
 
 build:
   number: 0
@@ -24,8 +24,8 @@ requirements:
   run:
     - typing_extensions >=4.5.0
     - python >=${{ python_min }}
-    - opentelemetry-api ==1.45.2
-    - opentelemetry-semantic-conventions ==0.66b2
+    - opentelemetry-api ==1.46.1
+    - opentelemetry-semantic-conventions ==0.67b1
     - typing-extensions >=4.5.0
     # - typing_extensions >=4.5.0
     # - pyyaml >=6.0
