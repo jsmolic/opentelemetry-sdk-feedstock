@@ -60,3 +60,4 @@ extra:
     - mariusvniekerk
     - conda-forge/opentelemetry-api
     - conda-forge/opentelemetry-semantic-conventions
+    - jsmolic
