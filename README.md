@@ -189,6 +189,7 @@ Feedstock Maintainers
 
 * [@conda-forge/opentelemetry-api](https://github.com/orgs/conda-forge/teams/opentelemetry-api/)
 * [@conda-forge/opentelemetry-semantic-conventions](https://github.com/orgs/conda-forge/teams/opentelemetry-semantic-conventions/)
+* [@jsmolic](https://github.com/jsmolic/)
 * [@mariusvniekerk](https://github.com/mariusvniekerk/)
 * [@pb01ka](https://github.com/pb01ka/)
 * [@rxm7706](https://github.com/rxm7706/)
